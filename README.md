@@ -1,4 +1,4 @@
-﻿![logo](https://raw.githubusercontent.com/dzh0ni/Network-Profile-Tool/refs/heads/main/Imagenes/anime-404-gomen-.jpg)
+﻿![logo](https://raw.githubusercontent.com/dzh0ni/WiFi-Profile-Manager/refs/heads/main/Imagenes/WiFi-Profile-Manager.png)
 
 # 📡 Network Profile Tool
 
