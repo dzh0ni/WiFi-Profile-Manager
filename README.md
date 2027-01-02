@@ -1,4 +1,4 @@
-﻿![logo](https://raw.githubusercontent.com/dzh0ni/WiFi-Profile-Manager/refs/heads/main/Imagenes/WiFi-Profile-Manager.png)
+﻿![logo](https://raw.githubusercontent.com/dzh0ni/Network-Profile-Tool/refs/heads/main/Imagenes/Network-Profile-Tool.png)
 
 # 📡 Network Profile Tool
 
@@ -27,7 +27,7 @@ Herramienta de línea de comandos en **PowerShell** para **gestionar, auditar y 
 
 1. **Descarga el repositorio en ZIP**:
 
-   [📥 Descargar Network Profile Tool](https://github.com/dzh0ni/WiFi-Profile-Manager/archive/refs/heads/main.zip)
+   [📥 Descargar Network Profile Tool](https://github.com/dzh0ni/Network-Profile-Tool/archive/refs/heads/main.zip)
 
 2. **Descomprime el archivo ZIP** en una carpeta de tu elección.
 
@@ -46,9 +46,9 @@ Herramienta de línea de comandos en **PowerShell** para **gestionar, auditar y 
 ## 🧭 Estructura del proyecto
 
 ```text
-WiFi-Profile-Manager/
+Network-Profile-Tool/
 ├── Imagenes/
-│   └── WiFi-Profile-Manager.png   # Logo / banner del proyecto
+│   └── Network-Profile-Tool.png   # Logo / banner del proyecto
 ├── NetworkProfileTool.ps1         # Script principal
 ├── RunNetworkProfileTool.cmd      # Lanzador para Windows
 ├── README.md                      # Documentación del proyecto
