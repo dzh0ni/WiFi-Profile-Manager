@@ -4,7 +4,7 @@
 
 Herramienta de línea de comandos en **PowerShell** para **gestionar, auditar y recuperar la configuración de redes Wi-Fi** guardadas en Windows, incluyendo la extracción de contraseñas de perfiles propios. Diseñada para administradores y auditorías de seguridad en equipos autorizados.
 
-> ⚠️ **Nota:** Todos los SSID y contraseñas mostrados en este README son **ficticios** y solo sirven como ejemplo de formato. Nunca publiques datos reales de redes.
+> ⚠️ **Nota:** Todos los SSID y contraseñas mostrados en este README son **ficticios** y solo sirven como ejemplo de formato.
 
 ---
 
@@ -39,7 +39,7 @@ Herramienta de línea de comandos en **PowerShell** para **gestionar, auditar y 
 
 1. **Descarga el repositorio en ZIP**:
 
-   [📥 Descargar Network Profile Tool](https://github.com/dzh0ni/WiFi-Key-Harvester/archive/refs/heads/main.zip)
+   [📥 Descargar Network Profile Tool](https://github.com/dzh0ni/WiFi-Profile-Manager/archive/refs/heads/main.zip)
 
 2. **Descomprime el archivo ZIP** en una carpeta de tu elección.
 
@@ -58,11 +58,13 @@ Herramienta de línea de comandos en **PowerShell** para **gestionar, auditar y 
 ## 🧭 Estructura del proyecto
 
 ```text
-WiFi-Key-Harvester/
-├── NetworkProfileTool.ps1        # Script principal
-├── RunNetworkProfileTool.cmd     # Lanzador para Windows
-├── README.md                     # Documentación del proyecto
-└── LICENSE                       # Licencia del proyecto
+WiFi-Profile-Manager/
+├── Imagenes/
+│   └── WiFi-Profile-Manager.png   # Logo / banner del proyecto
+├── NetworkProfileTool.ps1         # Script principal
+├── RunNetworkProfileTool.cmd      # Lanzador para Windows
+├── README.md                      # Documentación del proyecto
+└── LICENSE                        # Licencia del proyecto
 ```
 
 ### 📂 Archivos generados en ejecución
@@ -208,19 +210,12 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 ## 🔒 Seguridad y privacidad
 
-- **No publiques datos reales** de SSID ni contraseñas en el repositorio, issues o capturas.
-- Añade los archivos generados al `.gitignore`:
-
-```text
-Database_Passwords/
-auditoria.log
-auditoria_wifi_*.json
-auditoria_wifi_*.csv
-auditoria_wifi_*.html
-base_datos_*.txt
-```
-
-- Si expusiste credenciales reales por accidente, **cámbialas de inmediato** y limpia el historial de Git con `git filter-repo`.
+- ⚠️ Los reportes generados (TXT, JSON, CSV, HTML) contienen las **contraseñas en texto plano**.
+  Guárdalos en un lugar seguro y **no los compartas** ni los subas a la nube.
+- 🗑️ Elimina los archivos generados cuando ya no los necesites.
+- 🖥️ Ejecuta la herramienta **solo en equipos y redes propias o con autorización expresa**.
+- 👤 Usa una cuenta con permisos adecuados; los perfiles de otros usuarios requieren
+  PowerShell **como Administrador**.
 
 ---
 
