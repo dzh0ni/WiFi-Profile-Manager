@@ -23,18 +23,6 @@ Herramienta de línea de comandos en **PowerShell** para **gestionar, auditar y 
 
 ---
 
-## 🖼️ Vista previa
-
-> Flujo de ejecución del script:
-> - **Initialize-Environment** → crea directorio de salida y log
-> - **Show-Banner** → banner ASCII e información del sistema
-> - **Get-WiFiProfiles** → enumera perfiles con `netsh wlan show profiles`
-> - **Get-ProfileDetails** → extrae detalles con `netsh wlan show profile key=clear`
-> - **Export-AllFormats** → genera TXT / JSON / CSV / HTML
-> - **Show-AllTable / Menu** → visualización en consola
-
----
-
 ## 🚀 Instalación y uso
 
 1. **Descarga el repositorio en ZIP**:
